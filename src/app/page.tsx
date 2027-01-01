@@ -32,7 +32,7 @@ export default async function Home() {
 
       <header className="site-header">
         <div className="wrap nav">
-          <Link className="brand" href="/" aria-label="CAF OVERSEAS Home"><span className="brand-mark">CAF</span><span className="brand-name">OVERSEAS<small>CAREER · OPPORTUNITY · TRUST</small></span></Link>
+          <Link className="brand" href="/" aria-label="CAF OVERSEAS Home"><img src="/caf-overseas-logo.svg" alt="CAF OVERSEAS" /></Link>
           <nav className="links" aria-label="প্রধান মেনু">
             <Link href="/">হোম</Link><Link href="/jobs">চাকরি খুঁজুন</Link><Link href="/dashboard">আমার আবেদন</Link><Link href="/login">লগইন</Link><Link className="btn nav-cta" href="/register">অ্যাকাউন্ট খুলুন</Link>
           </nav>
