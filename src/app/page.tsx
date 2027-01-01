@@ -37,7 +37,7 @@ export default async function Home() {
         <section className="section wrap">
           <h2>সাম্প্রতিক চাকরির বিজ্ঞপ্তি</h2><p className="sub">প্রকাশিত সুযোগগুলো দেখুন এবং বিস্তারিত জেনে আবেদন করুন।</p>
           {!configured && <p className="notice">ডেটাবেস সংযোগ এখনো কনফিগার করা হয়নি।</p>}
-          {configured && !jobs.length && <p className="notice">CAF OVERSEAS-এর প্রকাশিত ৩টি নিয়োগ বিজ্ঞপ্তি দেখতে <Link href="/jobs">চাকরির বিজ্ঞপ্তি</Link> পেজে যান। এগুলো সরবরাহকৃত সার্কুলারের তথ্য; নিয়োগকর্তার স্বাধীন যাচাই সম্পন্ন হয়েছে—এমন দাবি করা হচ্ছে না।</p>}
+          {configured && !jobs.length && <p className="notice">CAF OVERSEAS-এর প্রকাশিত ৩টি নিয়োগ বিজ্ঞপ্তি দেখতে <Link href="/jobs">চাকরির বিজ্ঞপ্তি</Link> পেজে যান।</p>}
           <div className="cards">{jobs.map(j => <article className="card" key={j.id}>
             <span className="tag">{j.category || 'Overseas Opportunity'}</span><h3>{j.title}</h3>
             <p className="meta">{j.city ? j.city + ', ' : ''}{j.country}<br />{j.employment_type || 'Full-time'}<br />
@@ -53,7 +53,6 @@ export default async function Home() {
             <div className="card"><h3>৩. আবেদন ট্র্যাক</h3><p className="meta">আবেদন জমা দিয়ে Application ID ও অবস্থা দেখুন।</p></div>
           </div>
         </div></section>
-        <section className="section wrap"><p className="notice"><b>সতর্কতা:</b> নিয়োগকর্তা, চাকরির চাহিদাপত্র, বেতন, ভিসা ও নিয়োগ-অনুমতির তথ্য যাচাই না করে কোনো অর্থ প্রদান করবেন না।</p></section>
         <section className="contact-section"><div className="wrap">
           <h2>যোগাযোগ করুন</h2><p>CAF OVERSEAS-এর সঙ্গে যোগাযোগের জন্য নিচের নম্বর বা ইমেইল ব্যবহার করুন।</p>
           <div className="contact-grid">
