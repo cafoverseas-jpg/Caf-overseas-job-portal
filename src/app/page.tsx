@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { createClient } from '@/lib/supabase/server';
 
@@ -21,7 +22,9 @@ export default async function Home() {
     <>
       <div className="topbar"><div className="wrap">CAF OVERSEAS · International Recruitment &amp; Career Services</div></div>
       <header className="wrap nav">
-        <Link className="brand" href="/">CAF <span>OVERSEAS</span></Link>
+        <Link className="brand" href="/" aria-label="CAF OVERSEAS Home">
+          <Image src="/caf-overseas-logo.webp" alt="CAF OVERSEAS" width={190} height={115} priority style={{width:'190px',height:'auto'}} />
+        </Link>
         <nav className="links">
           <Link href="/jobs">চাকরি খুঁজুন</Link><Link href="/dashboard">আমার আবেদন</Link>
           <Link href="/login">লগইন</Link><Link className="btn" href="/register">রেজিস্ট্রেশন</Link>
