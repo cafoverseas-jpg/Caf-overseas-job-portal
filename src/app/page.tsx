@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { createClient } from '@/lib/supabase/server';
+import SiteMenu from './components/site-menu';
 
 export const dynamic = 'force-dynamic';
 
@@ -18,7 +19,7 @@ export default async function Home() {
     <div className="topbar"><div className="wrap topbar-inner"><strong>CAF OVERSEAS</strong><span>বিদেশে কর্মসংস্থানের তথ্য ও আবেদন সহায়তা</span></div></div>
     <header className="wrap nav">
       <Link className="brand" href="/" aria-label="CAF OVERSEAS Home"><Image src="/caf-overseas-logo.webp" alt="CAF OVERSEAS" width={190} height={115} priority style={{width:'170px',height:'auto'}} /></Link>
-      <nav className="links"><Link href="/jobs">চাকরির বিজ্ঞপ্তি</Link><Link href="/dashboard">আমার আবেদন</Link><Link href="/login">লগইন</Link><Link className="btn nav-cta" href="/register">অ্যাকাউন্ট খুলুন</Link></nav>
+      <nav className="links"><Link href="/jobs">চাকরির বিজ্ঞপ্তি</Link><Link href="/dashboard">আমার আবেদন</Link><Link href="/login">লগইন</Link><Link className="btn nav-cta" href="/register">অ্যাকাউন্ট খুলুন</Link><SiteMenu /></nav>
     </header>
     <main>
       <section className="hero"><div className="wrap hero-grid"><div className="hero-copy">
@@ -40,7 +41,7 @@ export default async function Home() {
 
       <section className="steps-section"><div className="wrap"><div className="center-heading"><span className="section-kicker">কীভাবে শুরু করবেন</span><h2>আবেদনের সহজ তিন ধাপ</h2><p className="sub">পোর্টাল ব্যবহার করে আপনার আবেদন-সংক্রান্ত কাজ গুছিয়ে নিন।</p></div><div className="steps-grid"><article className="step"><span className="step-no">01</span><h3>অ্যাকাউন্ট তৈরি করুন</h3><p>নিজের তথ্য দিয়ে রেজিস্ট্রেশন করে প্রোফাইল তৈরি করুন।</p></article><article className="step"><span className="step-no">02</span><h3>বিজ্ঞপ্তি ও শর্ত দেখুন</h3><p>পছন্দের চাকরির যোগ্যতা, বেতন ও প্রয়োজনীয় তথ্য পড়ুন।</p></article><article className="step"><span className="step-no">03</span><h3>আবেদন অনুসরণ করুন</h3><p>আবেদন জমা দেওয়ার পর ড্যাশবোর্ডে অগ্রগতি দেখুন।</p></article></div></div></section>
 
-      <section className="contact-section"><div className="wrap contact-wrap"><div className="contact-heading"><span className="section-kicker">সরাসরি যোগাযোগ</span><h2>আপনার প্রয়োজনে CAF OVERSEAS-এর সঙ্গে যোগাযোগ করুন</h2><p>চাকরির বিজ্ঞপ্তি ও পোর্টাল-সংক্রান্ত সাধারণ তথ্যের জন্য আমাদের নির্ধারিত যোগাযোগের মাধ্যম ব্যবহার করুন।</p></div><div className="contact-grid">
+      <section className="contact-section" id="contact"><div className="wrap contact-wrap"><div className="contact-heading"><span className="section-kicker">সরাসরি যোগাযোগ</span><h2>আপনার প্রয়োজনে CAF OVERSEAS-এর সঙ্গে যোগাযোগ করুন</h2><p>চাকরির বিজ্ঞপ্তি ও পোর্টাল-সংক্রান্ত সাধারণ তথ্যের জন্য আমাদের নির্ধারিত যোগাযোগের মাধ্যম ব্যবহার করুন।</p></div><div className="contact-grid">
         <a className="contact-card" href="tel:01632314828"><span className="contact-icon">☎</span><span className="contact-label">ফোন নম্বর</span><strong>01632314828</strong><small>কল করতে ট্যাপ করুন</small></a>
         <a className="contact-card" href="tel:01319399004"><span className="contact-icon">☎</span><span className="contact-label">ফোন নম্বর</span><strong>01319399004</strong><small>কল করতে ট্যাপ করুন</small></a>
         <a className="contact-card" href="mailto:cafoverseas@gmail.com"><span className="contact-icon">✉</span><span className="contact-label">ইমেইল ঠিকানা</span><strong>cafoverseas@gmail.com</strong><small>ইমেইল পাঠাতে ট্যাপ করুন</small></a>
