@@ -27,7 +27,7 @@ export default async function EmployerPortal() {
   const [{ data: jobs }, { data: applications }] = employerIds.length
     ? await Promise.all([
         supabase.from('jobs').select('id,title,country,status,created_at').in('employer_id', employerIds).order('created_at', { ascending: false }),
-        supabase.from('employer_application_summaries').select('id,application_number,status,created_at,job_title,employer_id').order('created_at', { ascending: false }).limit(100)
+        supabase.from('employer_application_summaries').select('id,application_number,status,created_at,job_title,employer_id').in('employer_id', employerIds).order('created_at', { ascending: false }).limit(100)
       ])
     : [{ data: [] }, { data: [] }];
 
