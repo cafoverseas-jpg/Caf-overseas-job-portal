@@ -37,7 +37,7 @@ export default async function Home() {
         <section className="section wrap">
           <h2>সাম্প্রতিক চাকরির বিজ্ঞপ্তি</h2><p className="sub">প্রকাশিত সুযোগগুলো দেখুন এবং বিস্তারিত জেনে আবেদন করুন।</p>
           {!configured && <p className="notice">ডেটাবেস সংযোগ এখনো কনফিগার করা হয়নি।</p>}
-          {configured && !jobs.length && <p className="notice">এই মুহূর্তে কোনো যাচাইকৃত ও প্রকাশিত চাকরির বিজ্ঞপ্তি নেই।</p>}
+          {configured && !jobs.length && <p className="notice">CAF OVERSEAS-এর প্রকাশিত ৩টি নিয়োগ বিজ্ঞপ্তি দেখতে <Link href="/jobs">চাকরির বিজ্ঞপ্তি</Link> পেজে যান। এগুলো সরবরাহকৃত সার্কুলারের তথ্য; নিয়োগকর্তার স্বাধীন যাচাই সম্পন্ন হয়েছে—এমন দাবি করা হচ্ছে না।</p>}
           <div className="cards">{jobs.map(j => <article className="card" key={j.id}>
             <span className="tag">{j.category || 'Overseas Opportunity'}</span><h3>{j.title}</h3>
             <p className="meta">{j.city ? j.city + ', ' : ''}{j.country}<br />{j.employment_type || 'Full-time'}<br />
